@@ -2,13 +2,18 @@
   "name": "headcount-ai",
   "description": "Free marketing skills from Headcount AI.",
   "owner": {
-    "name": "Headcount AI"
+    "name": "headcountai.dev"
   },
   "plugins": [
     {
       "name": "headcount-ai-seo",
-      "source": "./",
-      "description": "AI visibility tracking, technical SEO fixes and backlink building."
+      "source": "./plugins/directory",
+      "description": "AI visibility, technical SEO and backlinks. Instructions only, nothing to set up."
+    },
+    {
+      "name": "headcount-ai-seo-scripts",
+      "source": "./plugins/full",
+      "description": "The same three skills with Python scripts for larger sites and weekly AI visibility numbers."
     }
   ]
 }

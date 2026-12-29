@@ -2,9 +2,9 @@
   "name": "headcount-ai-seo",
   "displayName": "Headcount AI SEO",
   "version": "1.0.0",
-  "description": "Three SEO skills: check how often ChatGPT, Claude, Perplexity and Gemini recommend your brand, find and rank the technical faults that stop pages from ranking, and earn backlinks with drafts you approve.",
+  "description": "Three SEO skills: check whether AI assistants recommend your brand, find the technical faults that stop pages from ranking, and earn backlinks with drafts you approve.",
   "author": {
-    "name": "Headcount AI",
+    "name": "headcountai.dev",
     "url": "https://headcountai.dev"
   },
   "homepage": "https://headcountai.dev",
