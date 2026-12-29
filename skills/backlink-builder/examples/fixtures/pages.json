@@ -1,0 +1,20 @@
+{
+  "_note": "example, fictional pages for --dry-run. Target brand: Tidewater Payroll (tidewaterpayroll.example).",
+  "tracker": [
+    {"url": "https://brightline.example/labor-costs-2027", "target_domain": "tidewaterpayroll.example"},
+    {"url": "https://ledgerlane.example/payroll-tax-mistakes", "target_domain": "tidewaterpayroll.example"},
+    {"url": "https://kitchenledger.example/resources", "target_domain": "tidewaterpayroll.example"}
+  ],
+  "resource_page": "https://kitchenledger.example/resources",
+  "pages": {
+    "https://brightline.example/labor-costs-2027": "<html><head><title>Labor costs</title></head><body><p>Maya Chen, CEO of <a href=\"https://tidewaterpayroll.example/\">Tidewater Payroll</a>, says owners should model wage increases per shift.</p></body></html>",
+    "https://ledgerlane.example/payroll-tax-mistakes": "<html><head><meta name=\"robots\" content=\"index,follow\"></head><body><p>Luis Ortega of Tidewater Payroll warns about misclassified tips.</p><a rel=\"nofollow\" href=\"https://twitter.example/ledgerlane\">Follow us</a></body></html>",
+    "https://kitchenledger.example/resources": "<html><body><h1>Restaurant resources</h1><ul><li><a href=\"https://foodbizinsider.example/labor-guide\">Labor guide</a></li><li><a href=\"https://oldtipcalc.example/tool\">Tip pooling calculator</a></li><li><a href=\"https://gone-hospitality.example/hiring\">Hiring checklist</a></li><li><a href=\"https://tidewaterpayroll.example/tip-pool-calculator\" rel=\"noopener\">Tip pool calculator by Tidewater</a></li></ul></body></html>"
+  },
+  "status": {
+    "https://oldtipcalc.example/tool": 404,
+    "https://gone-hospitality.example/hiring": "error:URLError",
+    "https://foodbizinsider.example/labor-guide": 200,
+    "https://tidewaterpayroll.example/tip-pool-calculator": 200
+  }
+}

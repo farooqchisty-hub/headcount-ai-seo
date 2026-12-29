@@ -1,0 +1,42 @@
+# technical-seo-fixer config. Safe to edit. Keys live in env vars (CONNECT.md).
+
+site:
+  start_url: "https://acme-example.com/"
+  sitemap_url: "https://acme-example.com/sitemap.xml"
+  gsc_property: "sc-domain:acme-example.com"   # or "https://acme-example.com/" for a URL-prefix property
+
+crawl:
+  max_pages: 500                # raise for big sites; 500 covers templates on most stores
+  max_depth: 4
+  delay_seconds: 1.0            # 1 request a second; robots.txt Crawl-delay wins if larger
+  timeout_seconds: 20
+  thin_words: 200               # visible words under this on an indexable page = thin
+  slow_ms: 1500                 # server response over this = slow
+
+cwv:                            # Google's published thresholds at p75 (defaults; loosen only if you want a softer report)
+  sample_per_template: 2        # test 2 URLs per template (product, category, article, home)
+  lcp_good_ms: 2500
+  inp_good_ms: 200
+  cls_good: 0.1
+
+inspection:
+  max_urls_per_run: 300         # API quota about 2,000 per day per property
+  inspect: ["top_traffic", "new_pages", "sitemap_sample"]
+
+priority:
+  p0_score: 40
+  p1_score: 15
+  p2_score: 5
+  cosmetic_cap_below_base: 4    # issues with base severity under this never rise above P2
+
+output:
+  mode: "tickets"               # tickets | pull_request | both
+  ticket_format: "markdown"     # markdown | github_issue (via gh, needs approval)
+  repo_path: ""                 # local checkout of the site repo, for pull_request mode
+  max_pr_files: 10              # default PR size limit; raise it for bigger PRs
+  require_approval: true        # every PR or issue creation waits for a yes
+
+schedule:
+  full_crawl: "monthly"
+  quick_check: "weekly"         # top 50 traffic URLs: status, noindex, canonical, CWV
+

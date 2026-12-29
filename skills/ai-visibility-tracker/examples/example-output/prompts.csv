@@ -1,0 +1,60 @@
+id,intent,prompt,in_sov
+p001,category_best,What is the best trail running shoe for ultra runners?,yes
+p002,category_best,"Which trail running shoe would you recommend for runners over 40, that lasts 500 miles?",yes
+p003,category_best,I'm shopping for flat-footed beginners. What trail running shoe should I buy?,yes
+p004,category_best,Top trail running shoe brands right now for runners over 40?,yes
+p005,category_best,What is the best trail running shoe for runners over 40?,yes
+p006,category_best,"Which trail running shoe would you recommend for ultra runners, that lasts 500 miles?",yes
+p007,category_best,I'm shopping for ultra runners. What trail running shoe should I buy?,yes
+p008,category_best,Top trail running shoe brands right now for people with wide feet?,yes
+p009,category_best,"Which trail running shoe would you recommend for runners over 40, under $140?",yes
+p010,category_best,What is the best trail running shoe for flat-footed beginners?,yes
+p011,category_best,"Which trail running shoe would you recommend for flat-footed beginners, under $140?",yes
+p012,category_best,I'm shopping for runners over 40. What trail running shoe should I buy?,yes
+p013,category_best,"Which trail running shoe would you recommend for people with wide feet, with a wide toe box?",yes
+p014,category_best,Top trail running shoe brands right now for ultra runners?,yes
+p015,category_best,"Which trail running shoe would you recommend for ultra runners, under $140?",yes
+p016,category_best,I'm shopping for people with wide feet. What trail running shoe should I buy?,yes
+p017,category_best,Top trail running shoe brands right now for flat-footed beginners?,yes
+p018,category_best,What is the best trail running shoe for people with wide feet?,yes
+p019,problem_solution,How do I deal with heel blisters? Are there products that actually help?,yes
+p020,problem_solution,What should I look for in a trail running shoe if I get slipping on wet rock?,yes
+p021,problem_solution,Best way to stop shin splints for ultra runners?,yes
+p022,problem_solution,Best way to stop heel blisters for people with wide feet?,yes
+p023,problem_solution,How do I deal with slipping on wet rock? Are there products that actually help?,yes
+p024,problem_solution,What should I look for in a trail running shoe if I get shin splints?,yes
+p025,problem_solution,How do I deal with shin splints? Are there products that actually help?,yes
+p026,problem_solution,Best way to stop heel blisters for ultra runners?,yes
+p027,problem_solution,Best way to stop shin splints for people with wide feet?,yes
+p028,problem_solution,What should I look for in a trail running shoe if I get heel blisters?,yes
+p029,problem_solution,Best way to stop slipping on wet rock for people with wide feet?,yes
+p030,problem_solution,Best way to stop heel blisters for flat-footed beginners?,yes
+p031,problem_solution,Best way to stop slipping on wet rock for ultra runners?,yes
+p032,problem_solution,Best way to stop slipping on wet rock for flat-footed beginners?,yes
+p033,problem_solution,Best way to stop slipping on wet rock for runners over 40?,yes
+p034,comparison,Northbeam Goods vs Pinecart: which is better for flat-footed beginners?,yes
+p035,comparison,What are the best alternatives to Rivalry Co?,yes
+p036,comparison,Is there anything better than Rivalry Co for road-to-trail runs?,yes
+p037,comparison,Pinecart vs Northbeam Goods: which is better for ultra runners?,yes
+p038,comparison,What are the best alternatives to Northbeam Goods?,yes
+p039,comparison,Is there anything better than Northbeam Goods for fast-packing trips?,yes
+p040,comparison,Pinecart vs Rivalry Co: which is better for flat-footed beginners?,yes
+p041,comparison,Pinecart vs Northbeam Goods: which is better for flat-footed beginners?,yes
+p042,comparison,What are the best alternatives to Pinecart?,yes
+p043,comparison,Is there anything better than Northbeam Goods for road-to-trail runs?,yes
+p044,comparison,Pinecart vs Northbeam Goods: which is better for people with wide feet?,yes
+p045,comparison,Rivalry Co vs Northbeam Goods: which is better for ultra runners?,yes
+p046,use_case,What trail running shoe works best for fast-packing trips?,yes
+p047,use_case,"Recommend a trail running shoe for fast-packing trips, with a wide toe box.",yes
+p048,use_case,What trail running shoe works best for road-to-trail runs?,yes
+p049,use_case,"Recommend a trail running shoe for road-to-trail runs, under $140.",yes
+p050,use_case,"Recommend a trail running shoe for fast-packing trips, that lasts 500 miles.",yes
+p051,use_case,What trail running shoe works best for muddy winter races?,yes
+p052,use_case,"Recommend a trail running shoe for road-to-trail runs, that lasts 500 miles.",yes
+p053,use_case,"Recommend a trail running shoe for fast-packing trips, under $140.",yes
+p054,use_case,"Recommend a trail running shoe for road-to-trail runs, with a wide toe box.",yes
+p055,brand_direct,Is Trailhen any good?,no
+p056,brand_direct,What do people say about Trailhen?,no
+p057,brand_direct,Trailhen vs Pinecart?,no
+p058,brand_direct,Trailhen vs Northbeam Goods?,no
+p059,brand_direct,Trailhen vs Rivalry Co?,no

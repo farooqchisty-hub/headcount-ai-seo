@@ -1,0 +1,7 @@
+domain,url,lane,topic_text,dr,organic_traffic,traffic_trend_6m,ref_domains,outbound_domains_on_page,write_for_us_page,sponsored_posts_90d,spam_anchor_hits,country_match,contact_found
+restaurantownerdaily.example,https://restaurantownerdaily.example/tip-pooling-rules,mention,"Tip pooling rules for restaurant owners. Tools like Tidewater Payroll can automate tip pooling and wages.",56,84000,0.05,2100,14,no,0,0,yes,yes
+kitchenledger.example,https://kitchenledger.example/resources,resource,"Restaurant small business resources: payroll, hiring, labor costs, hospitality software",41,12000,-0.1,640,62,no,0,0,yes,yes
+foodbizinsider.example,https://foodbizinsider.example/labor-guide,broken,"Restaurant labor cost guide with wages and payroll links",63,150000,0.12,5400,28,no,0,0,yes,yes
+bestbizlinks.example,https://bestbizlinks.example/business-tips-2026,guest,"Business tips, casino bonuses, payday loans, payroll, crypto, travel",52,300,-0.7,9800,240,yes,22,6,no,yes
+hospitalityhq.example,https://hospitalityhq.example/podcast,podcast,"Podcast for restaurant and hospitality operators on hiring, labor and wages",38,9000,0.2,310,9,no,0,0,yes,yes
+smallbiztools.example,https://smallbiztools.example/payroll-calculators,gap,"Free small business payroll calculators and tools",49,22000,-0.65,800,35,yes,7,0,yes,no

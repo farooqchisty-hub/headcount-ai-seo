@@ -1,0 +1,48 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "text": "Good options include Pinecart Stabil 4 and Northbeam Goods Trailmax. "
+          },
+          {
+            "text": "Both have firm midsoles."
+          }
+        ]
+      },
+      "groundingMetadata": {
+        "webSearchQueries": [
+          "stability trail shoes flat feet"
+        ],
+        "groundingChunks": [
+          {
+            "web": {
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AbC123",
+              "title": "gearjournal.example"
+            }
+          },
+          {
+            "web": {
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/DeF456",
+              "title": "runreviewlab.example"
+            }
+          }
+        ],
+        "groundingSupports": [
+          {
+            "segment": {
+              "startIndex": 0,
+              "endIndex": 60
+            },
+            "groundingChunkIndices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

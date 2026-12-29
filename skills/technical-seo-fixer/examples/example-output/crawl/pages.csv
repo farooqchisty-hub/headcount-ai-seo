@@ -1,0 +1,10 @@
+url,status,final_url,redirects,chain,ms,depth,title,meta_description,meta_robots,x_robots,canonical,h1_count,h1,words,internal_links,external_links,img_no_alt,hreflang,error,inlinks
+https://trailhen.example/,200,https://trailhen.example/,0,,1,0,Trailhen trail running shoes for wide and flat feet,Wide-fit trail running shoes. Free 60-day returns.,,,https://trailhen.example/,1,Trail shoes for wide feet,325,6,1,0,0,,2
+https://trailhen.example/products/ridge,200,https://trailhen.example/products/ridge,0,,4,1,Ridge,Wide trail shoe.,,,https://trailhen.example/products/ridge,2,Ridge,304,1,0,1,0,,2
+https://trailhen.example/products/ridge-gtx,200,https://trailhen.example/products/ridge-gtx,0,,1,1,"Ridge GTX waterproof trail shoe, wide fit, for muddy winter trail races and long days",Wide trail shoe.,,,https://trailhen.example/products/ridge,0,,316,1,0,0,0,,1
+https://trailhen.example/blog/flat-feet,200,https://trailhen.example/blog/flat-feet,0,,1,1,Best trail shoes for flat feet,,noindex,,https://trailhen.example/blog/flat-feet,1,Flat feet,11,1,0,0,0,,1
+https://trailhen.example/orphan,200,https://trailhen.example/orphan,0,,1,1,Orphan landing page for winter,Winter page.,,,https://trailhen.example/orphan,1,Winter,306,0,0,0,0,,0
+https://trailhen.example/discontinued,404,https://trailhen.example/discontinued,0,,1,1,,,,,,,,,,,,,,0
+https://trailhen.example/old,200,https://trailhen.example/old/,1,301 https://trailhen.example/old,1,1,Old sale,,,,,1,Old sale,5,0,0,0,0,,1
+https://trailhen.example/cart,blocked_by_robots,,,,,1,,,,,,,,,,,,,,1
+https://trailhen.example/products/missing,404,https://trailhen.example/products/missing,0,,1,1,,,,,,,,,,,,,,1

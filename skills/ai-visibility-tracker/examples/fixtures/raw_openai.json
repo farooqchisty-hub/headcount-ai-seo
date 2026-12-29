@@ -1,0 +1,43 @@
+{
+  "id": "resp_fx1",
+  "object": "response",
+  "output": [
+    {
+      "type": "web_search_call",
+      "id": "ws_1",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "best trail running shoes flat feet"
+      }
+    },
+    {
+      "id": "msg_1",
+      "type": "message",
+      "status": "completed",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "For flat-footed beginners, three picks stand out:\n1. Pinecart Stabil 4, firm medial support.\n2. Trailhen Ridge, wide toe box and a stable base; reviewers call it reliable.\n3. Rivalry Co Glide, lighter but less support.",
+          "annotations": [
+            {
+              "type": "url_citation",
+              "start_index": 40,
+              "end_index": 80,
+              "url": "https://www.runreviewlab.example/best-stability-shoes",
+              "title": "Best stability shoes 2026"
+            },
+            {
+              "type": "url_citation",
+              "start_index": 81,
+              "end_index": 140,
+              "url": "https://trailhen.example/ridge",
+              "title": "Trailhen Ridge"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

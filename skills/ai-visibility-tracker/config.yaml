@@ -1,0 +1,56 @@
+# ai-visibility-tracker config. Every value here is safe to edit.
+# Keys never go in this file. They live in env vars (see CONNECT.md).
+
+brand:
+  name: "Acme Example"              # your brand as people write it
+  aliases: ["AcmeExample", "acme-example.com", "Acme"]   # other spellings; "Acme" alone risks false hits, remove if common word
+  domains: ["acme-example.com"]     # your owned domains, used to spot citations of you
+competitors:                         # up to 10; name then aliases separated by |
+  - "Rivalry Co|rivalry.co"
+  - "Northbeam Goods|northbeamgoods.com"
+  - "Pinecart|pinecart.io"
+
+prompts:
+  file: "data/prompts.csv"          # written by gen_prompts.py, edit by hand freely
+  max_prompts: 60                   # 40 to 80 is the useful range; more costs more and adds little
+  mix:                              # share of each intent in the generated set (sums to 1.0)
+    category_best: 0.30             # "best X for Y"
+    problem_solution: 0.25          # "how do I fix Z"
+    comparison: 0.20                # "A vs B", "alternatives to A"
+    use_case: 0.15                  # "X for small teams in winter"
+    brand_direct: 0.10              # "is Acme any good"; tracked separately, not in share of voice
+
+run:
+  samples_per_prompt: 3             # answers vary run to run; 3 is the minimum to see variance
+  providers: ["openai", "anthropic", "perplexity", "gemini"]   # remove any you have no key for
+  max_concurrency: 1                # sequential by default to stay inside rate limits
+  pause_seconds: 1.5                # wait between calls
+  system_hint: ""                   # leave empty to see what a normal user sees; any hint biases answers
+  max_calls_per_run: 800            # default cap; raise it to run more. 60 prompts x 4 providers x 3 samples = 720
+  budget_usd_per_run: 25            # default spend cap: run_prompts.py stops above this; raise it to spend more
+
+models:                             # model ids change often; check each vendor's model list
+  openai: "gpt-6-astra"
+  anthropic: "claude-sonnet-5-5"
+  perplexity_effort: "low"          # Perplexity Agent API preset; or set perplexity_model below
+  perplexity_model: ""              # e.g. "openai/gpt-5.6-terra"; empty means use the effort preset
+  gemini: "gemini-3.8-flash"
+  anthropic_version: "2023-06-01"   # API version header
+
+cost_estimate_usd_per_call:          # rough planning numbers incl. search fee + tokens; check vendor pricing pages
+  openai: 0.03
+  anthropic: 0.03                   # $10 per 1,000 searches plus tokens
+  perplexity: 0.02
+  gemini: 0.04
+
+scoring:
+  top_n_counts_as_recommended: 3    # mention in first 3 ranked items counts as "recommended"
+  sentiment_window_chars: 220       # text around a mention read for sentiment
+  min_samples_for_trend: 2          # need 2 weeks of data before calling a trend
+  significant_change_pts: 8         # week over week share-of-voice move worth flagging (percentage points)
+  high_variance_threshold: 0.34     # a prompt where the brand appears in 1 of 3 samples is "unstable"
+
+output:
+  dir: "data/runs"                  # raw responses, one JSONL per run
+  reports_dir: "reports"            # weekly markdown report
+

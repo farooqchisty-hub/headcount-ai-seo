@@ -1,0 +1,21 @@
+{
+  "name": "headcount-ai-seo",
+  "displayName": "Headcount AI SEO",
+  "version": "1.0.0",
+  "description": "Three SEO skills: check how often ChatGPT, Claude, Perplexity and Gemini recommend your brand, find and rank the technical faults that stop pages from ranking, and earn backlinks with drafts you approve.",
+  "author": {
+    "name": "Headcount AI",
+    "url": "https://headcountai.dev"
+  },
+  "homepage": "https://headcountai.dev",
+  "repository": "https://github.com/farooqchisty-hub/headcount-ai-seo",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "geo",
+    "ai-visibility",
+    "technical-seo",
+    "backlinks",
+    "marketing"
+  ]
+}

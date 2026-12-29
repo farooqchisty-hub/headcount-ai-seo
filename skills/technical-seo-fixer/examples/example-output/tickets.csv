@@ -1,0 +1,19 @@
+priority,issue,url,clicks,impressions,score,detail
+P0,broken_4xx,https://trailhen.example/discontinued,35.0,2600.0,16.1,0 internal links point here
+P0,broken_4xx,https://trailhen.example/products/missing,0.0,0.0,8.0,1 internal links point here
+P0,sitemap_url_not_200,https://trailhen.example/discontinued,35.0,2600.0,22.54,404
+P0,not_indexed,https://trailhen.example/orphan,12.0,900.0,19.34,Crawled - currently not indexed
+P1,orphan_in_sitemap,https://trailhen.example/discontinued,35.0,2600.0,16.1,no internal links found
+P1,orphan_in_sitemap,https://trailhen.example/orphan,12.0,900.0,13.82,no internal links found
+P1,noindex_in_sitemap,https://trailhen.example/blog/flat-feet,0.0,4100.0,29.82,noindex
+P1,sitemap_url_canonicalised_elsewhere,https://trailhen.example/products/ridge-gtx,410.0,22000.0,25.08,https://trailhen.example/products/ridge
+P1,missing_h1,https://trailhen.example/products/ridge-gtx,410.0,22000.0,16.72,
+P2,duplicate_meta_description,https://trailhen.example/products/ridge,960.0,31000.0,8.8,shared with 1 other URLs
+P2,duplicate_meta_description,https://trailhen.example/products/ridge-gtx,410.0,22000.0,8.36,shared with 1 other URLs
+P2,title_too_short,https://trailhen.example/products/ridge,960.0,31000.0,13.2,Ridge
+P2,cwv_needs_improvement,https://trailhen.example/products/ridge,960.0,31000.0,13.2,"LCP 3480.0, INP 240.0, CLS 0.04. Properly size images (1450 ms); Eliminate render-blocking resources (910 ms); Reduce unused JavaScript (620 ms)"
+P2,title_too_long,https://trailhen.example/products/ridge-gtx,410.0,22000.0,8.36,85 chars
+P2,missing_meta_description,https://trailhen.example/blog/flat-feet,0.0,4100.0,6.63,
+P3,multiple_h1,https://trailhen.example/products/ridge,960.0,31000.0,4.4,2 h1 tags
+P3,images_missing_alt,https://trailhen.example/products/ridge,960.0,31000.0,4.4,1 images
+P3,internal_links_to_redirect,https://trailhen.example/old,0.0,0.0,3.0,1 links; point them at https://trailhen.example/old/

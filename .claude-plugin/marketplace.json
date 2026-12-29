@@ -1,0 +1,14 @@
+{
+  "name": "headcount-ai",
+  "description": "Free marketing skills from Headcount AI.",
+  "owner": {
+    "name": "Headcount AI"
+  },
+  "plugins": [
+    {
+      "name": "headcount-ai-seo",
+      "source": "./",
+      "description": "AI visibility tracking, technical SEO fixes and backlink building."
+    }
+  ]
+}

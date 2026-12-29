@@ -1,0 +1,10 @@
+{
+  "_note": "EXAMPLE, fictional brand. Trailhen sells trail running shoes direct to consumer.",
+  "brand": "Trailhen",
+  "category": "trail running shoe",
+  "audiences": ["flat-footed beginners", "runners over 40", "ultra runners", "people with wide feet"],
+  "problems": ["heel blisters", "shin splints", "slipping on wet rock"],
+  "use_cases": ["muddy winter races", "fast-packing trips", "road-to-trail runs"],
+  "constraints": ["under $140", "with a wide toe box", "that lasts 500 miles"],
+  "competitors": ["Pinecart", "Rivalry Co", "Northbeam Goods"]
+}

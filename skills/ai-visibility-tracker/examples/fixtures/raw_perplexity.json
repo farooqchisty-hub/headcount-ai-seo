@@ -1,0 +1,41 @@
+{
+  "id": "resp_px",
+  "object": "response",
+  "status": "completed",
+  "model": "openai/gpt-5.6-terra",
+  "output": [
+    {
+      "type": "search_results",
+      "queries": [
+        "flat feet trail shoes"
+      ],
+      "results": [
+        {
+          "id": 1,
+          "url": "https://forum.runnersden.example/t/flat-feet-trail",
+          "title": "Flat feet on trails?",
+          "snippet": "..."
+        },
+        {
+          "id": 2,
+          "url": "https://www.gearjournal.example/trail-shoe-guide",
+          "title": "Trail shoe guide",
+          "snippet": "..."
+        }
+      ]
+    },
+    {
+      "type": "message",
+      "id": "m1",
+      "status": "completed",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "Runners on forums often suggest Trailhen Ridge and Pinecart Stabil 4 [web:1][web:2].",
+          "annotations": []
+        }
+      ]
+    }
+  ]
+}

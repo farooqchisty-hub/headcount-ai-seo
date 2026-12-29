@@ -1,0 +1,10 @@
+source,target,anchor,nofollow
+https://trailhen.example/,https://trailhen.example/products/ridge,Ridge,False
+https://trailhen.example/,https://trailhen.example/products/ridge-gtx,Ridge GTX,False
+https://trailhen.example/,https://trailhen.example/blog/flat-feet,Flat feet guide,False
+https://trailhen.example/,https://trailhen.example/old,Old sale,False
+https://trailhen.example/,https://trailhen.example/cart,Cart,False
+https://trailhen.example/,https://trailhen.example/products/missing,Missing,False
+https://trailhen.example/products/ridge,https://trailhen.example/,Home,False
+https://trailhen.example/products/ridge-gtx,https://trailhen.example/,Home,False
+https://trailhen.example/blog/flat-feet,https://trailhen.example/products/ridge,Ridge,False

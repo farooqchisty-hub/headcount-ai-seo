@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /cart
+Crawl-delay: 0

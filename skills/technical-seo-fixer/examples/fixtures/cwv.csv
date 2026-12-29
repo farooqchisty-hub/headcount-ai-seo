@@ -1,0 +1,2 @@
+target,lcp,inp,cls,lcp_rating,inp_rating,cls_rating,lab_score,lab_lcp_ms,field_lcp,field_inp,field_cls,top_fixes
+https://trailhen.example/products/ridge,3480.0,240.0,0.04,needs_improvement,needs_improvement,good,54,5120,3480,240,0.04,Properly size images (1450 ms); Eliminate render-blocking resources (910 ms); Reduce unused JavaScript (620 ms)

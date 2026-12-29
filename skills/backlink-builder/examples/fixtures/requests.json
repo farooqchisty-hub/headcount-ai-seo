@@ -1,0 +1,29 @@
+{
+  "_note": "example, fictional outlets and brand (Tidewater Payroll, payroll software for small restaurants). Request text is invented.",
+  "now": "2026-11-11T08:00:00Z",
+  "credentials": ["CPA"],
+  "experts": [
+    {"name": "Maya Chen, CEO", "topics": ["payroll", "restaurant", "tip pooling", "small business", "hiring", "wages", "labor costs", "hospitality"], "exclude": ["crypto"]},
+    {"name": "Luis Ortega, CPA, Head of Compliance", "credentials": ["CPA", "accountant"], "topics": ["payroll tax", "tax", "compliance", "overtime", "1099", "w-2", "minimum wage", "labor law"]}
+  ],
+  "requests": [
+    {"id": "Q-881", "platform": "qwoted", "outlet": "Brightline Business Weekly", "outlet_url": "https://brightline.example", "outlet_dr": 74, "outlet_monthly_traffic": 2400000,
+     "title": "Restaurant owners: how are you handling rising labor costs?", "query": "Looking for restaurant owners or payroll experts on how restaurants manage rising labor costs and minimum wage increases in 2027.",
+     "deadline": "2026-11-11T20:00:00Z", "responses_so_far": 6, "word_limit": 200},
+    {"id": "F-2210", "platform": "featured", "outlet": "The Ledger Lane", "outlet_url": "https://ledgerlane.example", "outlet_dr": 58, "outlet_monthly_traffic": 180000,
+     "title": "What is the most common payroll tax mistake small businesses make?", "query": "Accountants and CPAs: what is the most common payroll tax mistake you see, and how can owners avoid it?",
+     "deadline": "2026-11-13T17:00:00Z", "responses_so_far": 31, "word_limit": 150},
+    {"id": "J-77", "platform": "journorequest", "outlet": "freelance for Metro Daily Food", "outlet_url": "https://metrodailyfood.example", "outlet_dr": 81, "outlet_monthly_traffic": 9000000,
+     "title": "#journorequest tip pooling", "query": "#journorequest Talking to restaurant managers about tip pooling disputes with staff. DMs open, deadline today.",
+     "deadline": "2026-11-11T15:00:00Z", "responses_so_far": null, "word_limit": null},
+    {"id": "S-19", "platform": "sourcebottle", "outlet": "Growth Gazette", "outlet_url": "https://growthgazette.example", "outlet_dr": 22, "outlet_monthly_traffic": 4000,
+     "title": "Best crypto payroll apps", "query": "Seeking founders of crypto payroll apps for a sponsored roundup, contribution fee applies.",
+     "deadline": "2026-11-15T12:00:00Z", "responses_so_far": 2, "word_limit": 100},
+    {"id": "M-3", "platform": "mentionmatch", "outlet": "SaaS Operators Blog", "outlet_url": "https://saasoperators.example", "outlet_dr": 47, "outlet_monthly_traffic": 35000,
+     "title": "Hiring your first employee checklist", "query": "B2B founders: one tip for small business owners hiring their first employee.",
+     "deadline": "2026-11-12T23:00:00Z", "responses_so_far": 4, "word_limit": 120},
+    {"id": "Q-902", "platform": "qwoted", "outlet": "Nurse Career Today", "outlet_url": "https://nursecareer.example", "outlet_dr": 61, "outlet_monthly_traffic": 300000,
+     "title": "Nursing shift differentials", "query": "Looking for registered nurses to discuss shift differential pay.",
+     "deadline": "2026-11-12T12:00:00Z", "responses_so_far": 12, "word_limit": 150, "requires": ["RN"]}
+  ]
+}

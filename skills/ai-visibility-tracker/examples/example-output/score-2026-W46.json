@@ -1,0 +1,376 @@
+{
+  "run_id": "2026-W46",
+  "score": {
+    "overall": {
+      "answers": 71,
+      "mention_rate": 63.4,
+      "sov": 17.4,
+      "errors": 1
+    },
+    "by_provider": {
+      "openai": {
+        "answers": 18,
+        "mention_rate": 77.8,
+        "mention_rate_ci95": [
+          54.8,
+          91.0
+        ],
+        "top_n_rate": 55.6,
+        "sov": 20.6,
+        "competitor_sov": {
+          "Rivalry Co": 26.5,
+          "Pinecart": 26.5,
+          "Northbeam Goods": 26.5
+        },
+        "cite_rate": 55.6,
+        "avg_position": 2.64,
+        "sentiment": {
+          "positive": 13,
+          "neutral": 1
+        },
+        "cells": 6,
+        "unstable_cells": 3,
+        "unstable_share": 0.5
+      },
+      "anthropic": {
+        "answers": 17,
+        "mention_rate": 70.6,
+        "mention_rate_ci95": [
+          46.9,
+          86.7
+        ],
+        "top_n_rate": 52.9,
+        "sov": 19.0,
+        "competitor_sov": {
+          "Pinecart": 27.0,
+          "Northbeam Goods": 27.0,
+          "Rivalry Co": 27.0
+        },
+        "cite_rate": 35.3,
+        "avg_position": 2.33,
+        "sentiment": {
+          "positive": 12
+        },
+        "cells": 6,
+        "unstable_cells": 4,
+        "unstable_share": 0.67
+      },
+      "perplexity": {
+        "answers": 18,
+        "mention_rate": 55.6,
+        "mention_rate_ci95": [
+          33.7,
+          75.4
+        ],
+        "top_n_rate": 33.3,
+        "sov": 15.6,
+        "competitor_sov": {
+          "Pinecart": 28.1,
+          "Rivalry Co": 28.1,
+          "Northbeam Goods": 28.1
+        },
+        "cite_rate": 50.0,
+        "avg_position": 2.8,
+        "sentiment": {
+          "positive": 9,
+          "negative": 1
+        },
+        "cells": 6,
+        "unstable_cells": 4,
+        "unstable_share": 0.67
+      },
+      "gemini": {
+        "answers": 18,
+        "mention_rate": 50.0,
+        "mention_rate_ci95": [
+          29.0,
+          71.0
+        ],
+        "top_n_rate": 27.8,
+        "sov": 14.3,
+        "competitor_sov": {
+          "Pinecart": 28.6,
+          "Rivalry Co": 28.6,
+          "Northbeam Goods": 28.6
+        },
+        "cite_rate": 27.8,
+        "avg_position": 2.89,
+        "sentiment": {
+          "negative": 2,
+          "positive": 7
+        },
+        "cells": 6,
+        "unstable_cells": 6,
+        "unstable_share": 1.0
+      }
+    },
+    "prompts": {
+      "p001": {
+        "openai": "3/3",
+        "anthropic": "1/2",
+        "perplexity": "1/3",
+        "gemini": "1/3"
+      },
+      "p002": {
+        "openai": "2/3",
+        "anthropic": "2/3",
+        "perplexity": "3/3",
+        "gemini": "1/3"
+      },
+      "p003": {
+        "openai": "3/3",
+        "anthropic": "3/3",
+        "perplexity": "1/3",
+        "gemini": "2/3"
+      },
+      "p004": {
+        "openai": "2/3",
+        "anthropic": "1/3",
+        "perplexity": "1/3",
+        "gemini": "1/3"
+      },
+      "p005": {
+        "openai": "1/3",
+        "anthropic": "2/3",
+        "perplexity": "1/3",
+        "gemini": "2/3"
+      },
+      "p006": {
+        "openai": "3/3",
+        "anthropic": "3/3",
+        "perplexity": "3/3",
+        "gemini": "2/3"
+      }
+    },
+    "brand_direct_sentiment": {
+      "positive": 10,
+      "neutral": 1,
+      "negative": 1
+    },
+    "gaps": [
+      {
+        "url": "https://forum.runnersden.example/t/flat-feet-trail",
+        "domain": "forum.runnersden.example",
+        "citations": 11,
+        "providers": [
+          "anthropic",
+          "openai",
+          "perplexity"
+        ],
+        "prompts": [
+          "p001",
+          "p002",
+          "p003",
+          "p004",
+          "p005"
+        ],
+        "title": "",
+        "domain_only": false
+      },
+      {
+        "url": "https://pinecart.example/stabil",
+        "domain": "pinecart.example",
+        "citations": 9,
+        "providers": [
+          "anthropic",
+          "openai",
+          "perplexity"
+        ],
+        "prompts": [
+          "p001",
+          "p002",
+          "p003",
+          "p004",
+          "p005"
+        ],
+        "title": "",
+        "domain_only": false
+      },
+      {
+        "url": "https://www.reddit.example/r/trailrunning/comments/abc/wide_feet",
+        "domain": "reddit.example",
+        "citations": 7,
+        "providers": [
+          "anthropic",
+          "openai",
+          "perplexity"
+        ],
+        "prompts": [
+          "p002",
+          "p003",
+          "p004",
+          "p005"
+        ],
+        "title": "",
+        "domain_only": false
+      },
+      {
+        "url": "https://forum.runnersden.example/",
+        "domain": "forum.runnersden.example",
+        "citations": 6,
+        "providers": [
+          "gemini"
+        ],
+        "prompts": [
+          "p001",
+          "p003",
+          "p004",
+          "p005",
+          "p006"
+        ],
+        "title": "forum.runnersden.example",
+        "domain_only": true
+      },
+      {
+        "url": "https://www.gearjournal.example/trail-shoe-guide",
+        "domain": "gearjournal.example",
+        "citations": 6,
+        "providers": [
+          "anthropic",
+          "perplexity"
+        ],
+        "prompts": [
+          "p003",
+          "p004",
+          "p005"
+        ],
+        "title": "",
+        "domain_only": false
+      },
+      {
+        "url": "https://reddit.example/",
+        "domain": "reddit.example",
+        "citations": 5,
+        "providers": [
+          "gemini"
+        ],
+        "prompts": [
+          "p002",
+          "p003",
+          "p004",
+          "p005"
+        ],
+        "title": "reddit.example",
+        "domain_only": true
+      },
+      {
+        "url": "https://www.runreviewlab.example/best-stability-shoes",
+        "domain": "runreviewlab.example",
+        "citations": 5,
+        "providers": [
+          "openai",
+          "perplexity"
+        ],
+        "prompts": [
+          "p001",
+          "p003",
+          "p004",
+          "p005"
+        ],
+        "title": "",
+        "domain_only": false
+      },
+      {
+        "url": "https://gearjournal.example/",
+        "domain": "gearjournal.example",
+        "citations": 4,
+        "providers": [
+          "gemini"
+        ],
+        "prompts": [
+          "p001",
+          "p004",
+          "p005"
+        ],
+        "title": "gearjournal.example",
+        "domain_only": true
+      },
+      {
+        "url": "https://pinecart.example/",
+        "domain": "pinecart.example",
+        "citations": 4,
+        "providers": [
+          "gemini"
+        ],
+        "prompts": [
+          "p001",
+          "p004",
+          "p006"
+        ],
+        "title": "pinecart.example",
+        "domain_only": true
+      },
+      {
+        "url": "https://www.outdoorbuyers.example/winter-trail-shoes",
+        "domain": "outdoorbuyers.example",
+        "citations": 4,
+        "providers": [
+          "anthropic",
+          "openai",
+          "perplexity"
+        ],
+        "prompts": [
+          "p001",
+          "p005"
+        ],
+        "title": "",
+        "domain_only": false
+      },
+      {
+        "url": "https://outdoorbuyers.example/",
+        "domain": "outdoorbuyers.example",
+        "citations": 3,
+        "providers": [
+          "gemini"
+        ],
+        "prompts": [
+          "p001",
+          "p002",
+          "p003"
+        ],
+        "title": "outdoorbuyers.example",
+        "domain_only": true
+      },
+      {
+        "url": "https://runreviewlab.example/",
+        "domain": "runreviewlab.example",
+        "citations": 2,
+        "providers": [
+          "gemini"
+        ],
+        "prompts": [
+          "p002"
+        ],
+        "title": "runreviewlab.example",
+        "domain_only": true
+      }
+    ],
+    "unstable_threshold": 0.34
+  },
+  "diff": {
+    "providers": {
+      "openai": {
+        "sov_delta": 3.7,
+        "mention_rate_delta": 16.7,
+        "significant": false
+      },
+      "anthropic": {
+        "sov_delta": 8.5,
+        "mention_rate_delta": 35.3,
+        "significant": true
+      },
+      "perplexity": {
+        "sov_delta": -1.3,
+        "mention_rate_delta": -5.5,
+        "significant": false
+      },
+      "gemini": {
+        "sov_delta": 5.8,
+        "mention_rate_delta": 22.2,
+        "significant": false
+      }
+    },
+    "gained_prompts": [],
+    "lost_prompts": []
+  }
+}

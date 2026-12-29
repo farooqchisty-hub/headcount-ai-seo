@@ -1,0 +1,201 @@
+{
+  "run_id": "2026-W46",
+  "gaps": [
+    {
+      "url": "https://forum.runnersden.example/t/flat-feet-trail",
+      "domain": "forum.runnersden.example",
+      "citations": 11,
+      "providers": [
+        "anthropic",
+        "openai",
+        "perplexity"
+      ],
+      "prompts": [
+        "p001",
+        "p002",
+        "p003",
+        "p004",
+        "p005"
+      ],
+      "title": "",
+      "domain_only": false
+    },
+    {
+      "url": "https://pinecart.example/stabil",
+      "domain": "pinecart.example",
+      "citations": 9,
+      "providers": [
+        "anthropic",
+        "openai",
+        "perplexity"
+      ],
+      "prompts": [
+        "p001",
+        "p002",
+        "p003",
+        "p004",
+        "p005"
+      ],
+      "title": "",
+      "domain_only": false
+    },
+    {
+      "url": "https://www.reddit.example/r/trailrunning/comments/abc/wide_feet",
+      "domain": "reddit.example",
+      "citations": 7,
+      "providers": [
+        "anthropic",
+        "openai",
+        "perplexity"
+      ],
+      "prompts": [
+        "p002",
+        "p003",
+        "p004",
+        "p005"
+      ],
+      "title": "",
+      "domain_only": false
+    },
+    {
+      "url": "https://forum.runnersden.example/",
+      "domain": "forum.runnersden.example",
+      "citations": 6,
+      "providers": [
+        "gemini"
+      ],
+      "prompts": [
+        "p001",
+        "p003",
+        "p004",
+        "p005",
+        "p006"
+      ],
+      "title": "forum.runnersden.example",
+      "domain_only": true
+    },
+    {
+      "url": "https://www.gearjournal.example/trail-shoe-guide",
+      "domain": "gearjournal.example",
+      "citations": 6,
+      "providers": [
+        "anthropic",
+        "perplexity"
+      ],
+      "prompts": [
+        "p003",
+        "p004",
+        "p005"
+      ],
+      "title": "",
+      "domain_only": false
+    },
+    {
+      "url": "https://reddit.example/",
+      "domain": "reddit.example",
+      "citations": 5,
+      "providers": [
+        "gemini"
+      ],
+      "prompts": [
+        "p002",
+        "p003",
+        "p004",
+        "p005"
+      ],
+      "title": "reddit.example",
+      "domain_only": true
+    },
+    {
+      "url": "https://www.runreviewlab.example/best-stability-shoes",
+      "domain": "runreviewlab.example",
+      "citations": 5,
+      "providers": [
+        "openai",
+        "perplexity"
+      ],
+      "prompts": [
+        "p001",
+        "p003",
+        "p004",
+        "p005"
+      ],
+      "title": "",
+      "domain_only": false
+    },
+    {
+      "url": "https://gearjournal.example/",
+      "domain": "gearjournal.example",
+      "citations": 4,
+      "providers": [
+        "gemini"
+      ],
+      "prompts": [
+        "p001",
+        "p004",
+        "p005"
+      ],
+      "title": "gearjournal.example",
+      "domain_only": true
+    },
+    {
+      "url": "https://pinecart.example/",
+      "domain": "pinecart.example",
+      "citations": 4,
+      "providers": [
+        "gemini"
+      ],
+      "prompts": [
+        "p001",
+        "p004",
+        "p006"
+      ],
+      "title": "pinecart.example",
+      "domain_only": true
+    },
+    {
+      "url": "https://www.outdoorbuyers.example/winter-trail-shoes",
+      "domain": "outdoorbuyers.example",
+      "citations": 4,
+      "providers": [
+        "anthropic",
+        "openai",
+        "perplexity"
+      ],
+      "prompts": [
+        "p001",
+        "p005"
+      ],
+      "title": "",
+      "domain_only": false
+    },
+    {
+      "url": "https://outdoorbuyers.example/",
+      "domain": "outdoorbuyers.example",
+      "citations": 3,
+      "providers": [
+        "gemini"
+      ],
+      "prompts": [
+        "p001",
+        "p002",
+        "p003"
+      ],
+      "title": "outdoorbuyers.example",
+      "domain_only": true
+    },
+    {
+      "url": "https://runreviewlab.example/",
+      "domain": "runreviewlab.example",
+      "citations": 2,
+      "providers": [
+        "gemini"
+      ],
+      "prompts": [
+        "p002"
+      ],
+      "title": "runreviewlab.example",
+      "domain_only": true
+    }
+  ]
+}
